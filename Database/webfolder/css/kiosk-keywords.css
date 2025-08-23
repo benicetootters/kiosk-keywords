@@ -1,0 +1,9 @@
+#gres li {
+    display: inline-block;
+    list-style: none;
+    vertical-align: top;
+    cursor: pointer;
+    border: 1px solid skyblue;
+    padding: 4px;
+    margin: 2px;
+}
